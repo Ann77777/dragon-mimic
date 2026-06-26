@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Document</title>
+	<link rel="stylesheet" href="assets/style.css">
+	<link rel="stylesheet" href="assets/overlay.css">
+	<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+</head>
+<body>
+	<header>
+		<nav>
+			<ul>
+				<!-- <ol>
+					<li>Home</li>
+					<li class="bar">Blog</li>
+				</ol> -->
+			</ul>
+		</nav>
+	</header>
+	<main>
+		<h1>! สวสด :) ဟိုင်း</h1>
+		<p>everything, everywhere in all once.</p>
+		<form action="">
+			<label for="product-name"><i><img src="assets/dragon.png" alt=""></i>product:</label>
+			<input type="text" class="quo" name="product-name" id="product-name" maxlength="60">
+			<span>
+				<span></span>
+			    /60
+		    </span>
+			<br>
+			<label for="desiredValue">Your Target Number</label>
+			<input type="text" class="quo" id="desiredValue" name="">
+			<br>
+			<input type="button" value="Roll the Dice" class="btn randomDiceValue">
+			<p>It looks you <span class="numberofRolls">X</span> roll(s) to roll a <span class="number">Y</span>.</p>
+		</form>
+		<div>
+			<div class="main">
+				<header id="main-header">
+					<h1>Play Slot Machine.</h1>
+					<p>Build something too.</p>
+				</header>
+				<dialog id="my-dialog">
+					<h2>Choose your name</h2>
+					<form action="" method="dialog" id="my-form">
+						<div>
+							<label for="player-name">Player name</label>
+							<input type="text" name="" class="quo" id="player-name" size="20">
+							<span id="error-message"></span>
+						</div>
+						<div>
+							<input type="button" class="btn btn-alt" id="cancelAction" value="Cancel">
+							<input type="submit" class="btn" id="confirmAction"  value="Confirm">
+						</div>
+					</form>
+				</dialog>
+				<main>
+						<section id="game-configuration">
+							<ul class="players flex justify-center align-center">
+								<li>
+									<article>
+										<h2>Player 1</h2>
+										<h3>PLAYER NAME</h3>
+										<P id="firstPlayer">X</P>
+										<input type="button" class="btn btn-alt" id="editAction" value="Edit">
+									</article>
+								</li>
+								<li>
+									<article>
+										<h2>Player 2</h2>
+										<h3>PLAYER NAME</h3>
+										<P id="secondPlayer">O</P>
+										<input type="button" class="btn btn-alt" value="Edit">
+									</article>
+								</li>
+							</ul>
+							<div class="flex justify-center">
+								<input type="button" class="btn" id="mainDrill" value="roll the drill">
+							</div>
+						</section>
+						<section id="active-game">
+							<article  class="para flex justify-center">
+								<h3>You won, <span id="winner-name">PLAYER NAME</span>!</h3>
+								<p>Click "Roll the Drill" above, to start a new game!</p>
+							</article>
+							<p  class="para flex justify-center">It's your turn PLAYER NAME!</p>
+							<div class="drill flex justify-center">
+								<ol class="flex-wrap flex justify-center border-8" >
+									<li class="item border-8 w-50px h-50px grid"></li>
+									<li class="item border-8 w-50px h-50px grid"></li>
+									<li class="item border-8 w-50px h-50px grid"></li>
+									<li class="item border-8 w-50px h-50px grid"></li>
+									<li class="item border-8 w-50px h-50px grid"></li>
+									<li class="item border-8 w-50px h-50px grid"></li>
+									<li class="item border-8 w-50px h-50px grid"></li>
+									<li class="item border-8 w-50px h-50px grid"></li>
+									<li class="item border-8 w-50px h-50px grid"></li>
+								</ol>
+								<aside>
+									<article class="card">
+										<h3><a href="https://law.moj.gov.tw/LawClass/LawParaDeatil.aspx?pcode=C0000001&bp=34">ＰＯＮＹ～ＰＯＮＹ</a></h3>
+										<p>§222，§226</p>
+									</article>
+									<!-- <article>
+										<h3>ＩＮＣＬＵＳＩＯＮ</h3>
+										<p></p>
+									</article>
+									<article>
+										<h3>ＯＵＴＬＩＮＥＲ～</h3>
+										<p></p>
+									</article>
+									<article>
+										<h3>ＴＡＩＬＷＩＮＳ～</h3>
+										<p></p>
+									</article> -->
+								</aside>
+							</div>
+						</section>
+				</main>
+
+			</div>
+			<div></div>
+			<div></div>
+		</div>
+			
+	</main>
+	<script src="script.js"></script>
+	<script src="overlay.js"></script>
+	<script src="errors.js"></script>
+	<script src="jogger.js"></script>
+</body>
+</html>

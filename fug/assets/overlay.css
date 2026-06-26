@@ -1,0 +1,48 @@
+/* .modal{
+    position: fixed;
+    top: 20%;
+    left: calc(50% - 142.515px);
+    width: 285.13px;
+    background-color: white;
+    padding: 1rem;
+    border-radius: 6px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+} */
+
+
+#my-dialog{
+    position: fixed;
+    top: 50%;                 /* move element down 50% of viewport */
+    left: 50%;                /* move element right 50% of viewport */
+    transform: translate(-50%, -50%);  /* pull element back by half its size */
+
+
+    width: 285px;
+    background-color: white;
+    padding: 16px;
+    border-radius: 6px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.hidden{
+    display: none;
+}
+
+.show{
+    display: block;
+}
+
+.span-error{
+    color: red;
+    display: block;
+    font-size: 10px;
+}
+
+#error-message{
+    display: block;
+}
+
+/* card */
+
+
+
